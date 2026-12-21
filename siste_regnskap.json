@@ -1,0 +1,21 @@
+{
+    "regnskap": {
+        "fdda1afa2f09488eaab63850e5649e004f8f8fbf7bd03dc5d6ed440bef7ba99d": 2025,
+        "0be6e9d8bafd5e8ffa85df64e405867bda549a666cc799f5acf5430706711b92": 2025,
+        "af00d8c9220db83de6cfdbc234f21a080814f2c1c19c53f6fa1914ee5d1a933b": 2025,
+        "1943a55d6766a821cb4d17133af795a99eafaed44d5140bbab6d85a3d4ed93a8": 2025,
+        "0457d68c29027d7e834e8b6d179b372fdaf28ba670102ae37be1d67851ed3f85": 2025,
+        "395a41c1429b71353f3608166b83e07143b8b2a5860e4388d5fc4ccadbe6b915": 2025,
+        "d19e22d5502da4297cb95baa5c04201e6864e7c7de3fce79d961fcfdfa191ba0": 2025,
+        "b62ed0aa5670ad47915a07d59531bcc7bc75f1adb1d554d29972e308ac2fd432": 2025,
+        "ce65e5c01665cec43139af24a7abdd2b3659102e43c0ba68fc1e8f03822dc785": 2025,
+        "a00c0d37badfbefc60acc6906c7d9e3af684c49ea8227cfa3011ffbcbd3044ed": 2025,
+        "cde989a621c568e60383aefce2d4e9660c9514b8a9ac57ee6c61b5e54ddc0037": 2025
+    },
+    "kjoringer": [
+        {
+            "tidspunkt UTC": "21.12.2026 09:49:27",
+            "suksess": true
+        }
+    ]
+}
